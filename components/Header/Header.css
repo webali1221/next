@@ -1,0 +1,51 @@
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.sign-in{
+    cursor: pointer;
+    width:  100px;
+    height: 40px;
+    border: 1px solid #02897A;
+    border-radius: 3px;
+    transition: all 0.3s ease-in-out;
+}
+.sign-up{
+    cursor: pointer;
+    width:  100px;
+    height: 40px;
+    transition: all 0.3s ease-in-out;
+    background: #02897A;
+    color: white;
+    border: 1px solid #02897A;
+    border-radius: 3px;
+}
+.sign-in:hover{
+    background: #02897A;
+    color: white;
+}
+.sign-up:hover{
+    background: white;
+    color: #000;
+}
+ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 800px;
+}
+header{
+    margin-top: 20px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+li{
+    border-bottom: 2px solid transparent;
+    transition: all 0.3s ease-in-out;
+}
+li:hover{
+    border-bottom: 2px solid #02897A;
+}
